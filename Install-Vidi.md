@@ -1,10 +1,10 @@
-It is easiest to run GC2 using [Docker](https://docs.docker.com/linux/step_one/). After Docker is up and running, fetch the install, start and update scripts and run them.
+It is easiest to run Vidi using [Docker](https://docs.docker.com/linux/step_one/). After Docker is up and running, fetch the install, start and update scripts and run them.
 
 Get the scripts.
 
     curl https://raw.githubusercontent.com/mapcentia/dockerfiles/master/scripts/get.sh | bash
 
-Run the install script.   
+Run the install script. If you choose GC2 as backend, you have to edit vidi/config/config.js and set the gc2.host parameter. In this file you can also set other settings for Vidi. 
 
     bash scripts/vidi/install.sh
 
