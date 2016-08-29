@@ -12,6 +12,13 @@ Run the start script.
    
     bash scripts/vidi/start.sh  
 
+Browse either:   
+http://127.0.0.1:3000/app/[CartoDB_account]/[viz_id,viz_id,viz_id,...]   
+
+Or
+
+http://127.0.0.1:3000/app/[GC2_account]/[schema,schema,schema,....]   
+
 Update Vidi source code with latest. The script will pull from Git and process html and JavaScript for production use. After updating restart Vidi by running the start script.   
 
     bash scripts/gc2/update.sh
