@@ -6,6 +6,6 @@
 * Isochron
 * Street View
 #### Konfiguration
-* config-filer
+* [config filer](https://github.com/mapcentia/vidi/wiki/Konfiguration)
 #### Installation
 * [Docker installation](https://github.com/mapcentia/vidi/wiki/Install-Vidi)
