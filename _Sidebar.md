@@ -1,12 +1,12 @@
 #### Baggrund
 * [Om](https://github.com/mapcentia/vidi/wiki)
 #### Moduler
-* [Layer Search](https://github.com/mapcentia/vidi/wiki/Layer-Search)
+* [Layer Search](Layer-Search)
 * Conflict Search
 * Isochron
 * Street View
 #### Konfiguration
-* [config filer](https://github.com/mapcentia/vidi/wiki/Konfiguration)
+* [config filer](Konfiguration)
 #### Installation
-* [Docker installation](https://github.com/mapcentia/vidi/wiki/Install-Vidi)
+* [Docker installation](Install-Vidi)
 * [Windows installation](Windows-installation)
