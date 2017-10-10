@@ -9,3 +9,4 @@
 * [config filer](https://github.com/mapcentia/vidi/wiki/Konfiguration)
 #### Installation
 * [Docker installation](https://github.com/mapcentia/vidi/wiki/Install-Vidi)
+* [Windows installation](https://github.com/mapcentia/vidi/wiki/Install-Vidi)
