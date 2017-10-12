@@ -10,3 +10,4 @@
 #### Installation
 * [Docker installation](Install-Vidi)
 * [Windows installation](Windows-installation)
+#### Plugin-udvikling
