@@ -1,4 +1,3 @@
-# Windows installation
 Herunder følger en vejledning i at få Vidi op at køre på Windows (testet på Win 7 og Win10)
 
 **Installer Node og Npm:**   
