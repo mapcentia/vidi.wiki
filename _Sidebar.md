@@ -5,6 +5,7 @@
 * Conflict Search
 * Isochron
 * Street View
+* [Redigering](Redigering)
 #### Konfiguration
 * [config filer](Konfiguration)
 #### Installation
