@@ -21,4 +21,5 @@ Nu kan punktet rykkes eller attribut data ændres. Så snart ændringen er foret
 ## Slet
 Log in med det tilsendt brugernavn og passende kode. Vælg det punkt det ønsket slettet og tryk så på skraldespand ikonnet. 
 ![image](https://user-images.githubusercontent.com/49276387/55616020-2e4a3380-5791-11e9-9584-d316ac3f5bc8.png)
+
 Punktet slettes efter du trykker ok til valget. 
