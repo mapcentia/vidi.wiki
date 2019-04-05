@@ -1,5 +1,5 @@
 ## Oprettelse af et nyt punkt
-Gå ind på det tilsendt link. Du burde nu få vist følgende billede. Nederst i højere side kan du vælge Log in, her bruger du det tilsendte brugernavn samt kodeordet.
+Åbn det tilsendte link. Du burde nu få vist nedestående billede. Nederst i højere side kan du vælge Log in, her bruger du det tilsendte brugernavn samt kodeordet.
 
 ![](https://user-images.githubusercontent.com/49276387/55557514-4155f880-56ea-11e9-9d31-5c0d52c827ef.png)
 
@@ -13,7 +13,7 @@ Nu kan der medhjælp af "plus" ikonet afsættes et punkt på kortet. Efter punkt
 Punktet uploades til databasen i det du trykker på "Submit". Punktet vil være synlig i løsningen næste dag. 
  
 ## Redigering af et punkt
-Log in med det tilsendt brugernavn og passende kode. Derefter vælg det ønskede tilbud på kortet. Tryk nu på ikonnet med blyanten. 
+Log in med det tilsendte brugernavn og passende kode. Derefter vælg det ønskede tilbud på kortet. Tryk nu på ikonnet med blyanten. 
 ![image](https://user-images.githubusercontent.com/49276387/55615290-5c2e7880-578f-11e9-88f3-3499a66384fe.png)
 
 Nu kan punktet rykkes eller attribut data ændres. Så snart ændringen er foretaget tryk på "Submit" Ændring vil være synlig i løsningen den følgende dag. 
