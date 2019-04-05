@@ -12,4 +12,13 @@ Nu kan der medhjælp af "plus" ikonet afsættes et punkt på kortet. Efter punkt
 
 Punktet uploades til databasen i det du trykker på "Submit". Punktet vil være synlig i løsningen næste dag. 
  
+## Redigering af et punkt
+Log in med det tilsendt brugernavn og passende kode. Derefter vælg det ønskede tilbud på kortet. Tryk nu på ikonnet med blyanten. 
+![image](https://user-images.githubusercontent.com/49276387/55615290-5c2e7880-578f-11e9-88f3-3499a66384fe.png)
+
+Nu kan punktet rykkes eller attribut data ændres. Så snart ændringen er foretaget tryk på "Submit" Ændring vil være synlig i løsningen den følgende dag. 
+ 
 ## Slet
+Log in med det tilsendt brugernavn og passende kode. Vælg det punkt det ønsket slettet og tryk så på skraldespand ikonnet. 
+![image](https://user-images.githubusercontent.com/49276387/55616020-2e4a3380-5791-11e9-9584-d316ac3f5bc8.png)
+Punktet slettes efter du trykker ok til valget. 
