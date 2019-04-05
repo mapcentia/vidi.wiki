@@ -10,13 +10,13 @@ Herefter vælges ikonet "Lag" og så "Social-, Sundsheds og Arbejdsmarkedsområd
 Nu kan der medhjælp af "plus" ikonet afsættes et punkt på kortet. Efter punktet er afsat skal attribut tabellen udfyldes. 
 ![image](https://user-images.githubusercontent.com/49276387/55613282-a4976780-578a-11e9-84f4-89a832f0e8cb.png)
 
-Punktet uploades til databasen i det du trykker på "Submit". Punktet vil være synlig i løsningen næste dag. 
+Punktet uploades til databasen i det du trykker på "Submit". 
  
 ## Redigering af et punkt
 Log in med det tilsendte brugernavn og passende kode. Derefter vælg det ønskede tilbud på kortet. Tryk nu på ikonnet med blyanten. 
 ![image](https://user-images.githubusercontent.com/49276387/55615290-5c2e7880-578f-11e9-88f3-3499a66384fe.png)
 
-Nu kan punktet rykkes eller attribut data ændres. Så snart ændringen er foretaget tryk på "Submit" Ændring vil være synlig i løsningen den følgende dag. 
+Nu kan punktet rykkes eller attribut data ændres. Så snart ændringen er foretaget tryk på "Submit". 
  
 ## Slet
 Log in med det tilsendt brugernavn og passende kode. Vælg det punkt det ønsket slettet og tryk så på skraldespand ikonnet. 
