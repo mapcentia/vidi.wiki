@@ -1,9 +1,9 @@
 ## Oprettelse af et nyt punkt
-Herunder ses Vidi, som den ser ud ved opstart. Nederst i højere side kan du vælge Log in, her bruger du det tilsendte brugernavn samt kodeordet.
+Herunder ses Vidi, som den ser ud ved opstart. Nederst i højere side kan du vælge Log in, her bruger du dit brugernavn samt kodeordet.
 
 ![](https://user-images.githubusercontent.com/49276387/55557514-4155f880-56ea-11e9-9d31-5c0d52c827ef.png)
 
-Herefter vælges ikonet "Lag" og så "Social-, Sundsheds og Arbejdsmarkedsområdet"
+Herefter vælges ikonet "Lag" og så vælger du laget du vil oprette et nyt punkt til. I vores tilfælde er det laget "Social-, Sundsheds og Arbejdsmarkedsområdet"
 
 ![image](https://user-images.githubusercontent.com/49276387/55613083-1622e600-578a-11e9-91fc-2a57c1a1d432.png)
 
