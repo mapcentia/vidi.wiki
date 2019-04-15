@@ -13,7 +13,7 @@ Nu kan der medhjælp af "plus" ikonet afsættes et punkt på kortet. Efter punkt
 Punktet uploades til databasen i det du trykker på "Submit". 
  
 ## Redigering af et punkt
-Log in med det tilsendte brugernavn og passende kode. Derefter vælg det ønskede tilbud på kortet. Tryk nu på ikonnet med blyanten. 
+Log in med dit brugernavn og passende kode. Derefter vælges det punkt der skal redigere på kortet. Tryk nu på ikonnet med blyanten. 
 ![image](https://user-images.githubusercontent.com/49276387/55615290-5c2e7880-578f-11e9-88f3-3499a66384fe.png)
 
 Nu kan punktet rykkes eller attribut data ændres. Så snart ændringen er foretaget tryk på "Submit". 
