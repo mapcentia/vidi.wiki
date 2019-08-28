@@ -22,7 +22,7 @@ Derefter vælges det punkt der skal redigere på kortet. Tryk nu på ikonnet med
 Nu kan punktet rykkes eller attribut data ændres. Så snart ændringen er foretaget tryk på "Submit". 
  
 ## Slet
-Log in med det tilsendt brugernavn og passende kode. Vælg det punkt det ønsket slettet og tryk så på skraldespand ikonnet. 
+Log in med det tilsendt brugernavn og passende kode. Vælg info knappen i venstre side. Vælg derefter det punkt det ønsket slettet og tryk så på skraldespand ikonnet. 
 ![image](https://user-images.githubusercontent.com/49276387/55616020-2e4a3380-5791-11e9-9584-d316ac3f5bc8.png)
 
 Punktet slettes efter du trykker ok til valget. 
