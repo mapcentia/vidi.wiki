@@ -18,7 +18,7 @@ Log ind med dit brugernavn og passende kode. Tryk på infoknappen (Markeret med 
 
 
 Derefter vælges det punkt der skal redigere på kortet. Tryk nu på ikonnet med blyanten. 
-![image](https://user-images.githubusercontent.com/49276387/55615290-5c2e7880-578f-11e9-88f3-3499a66384fe.png)
+![RedigeringKnap](https://user-images.githubusercontent.com/49276387/63855725-68b2a800-c9a0-11e9-87f4-54bb06bb2828.PNG)
 
 Nu kan punktet rykkes eller attribut data ændres. Så snart ændringen er foretaget tryk på "Submit". 
  
