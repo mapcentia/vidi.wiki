@@ -14,6 +14,7 @@ Punktet uploades til databasen i det du trykker på "Submit".
  
 ## Redigering af et punkt
 Log ind med dit brugernavn og passende kode. Tryk på infoknappen (Markeret med rød på billedet). 
+![Infoknap](https://user-images.githubusercontent.com/49276387/63855244-3eacb600-c99f-11e9-8be1-01b071c0e2b6.PNG)
 
 
 Derefter vælges det punkt der skal redigere på kortet. Tryk nu på ikonnet med blyanten. 
